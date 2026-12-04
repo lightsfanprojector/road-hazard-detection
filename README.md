@@ -1,12 +1,11 @@
 # Road Hazard Detection — Traffic Cones & Potholes
 
-A small end-to-end object-detection project: a synthetic photorealistic dataset
+A small object-detection project: a synthetic photorealistic dataset
 is generated with SDXL-Turbo, auto-labelled, and used to fine-tune
 [Ultralytics YOLO26n](https://docs.ultralytics.com/) for detecting **traffic
 cones** and **potholes** on roads.
 
-Class names are always emitted as words (`traffic_cone`, `pothole`), never
-numeric ids — in the dataset YAML, terminal output and annotated images.
+Class names are always emitted as words (`traffic_cone`, `pothole`), in the dataset YAML, terminal output and annotated images.
 
 ![Dataset contact sheet](preview/contact_sheet.jpg)
 
@@ -21,7 +20,7 @@ numeric ids — in the dataset YAML, terminal output and annotated images.
 - **248 boxes**: 122 `traffic_cone`, 126 `pothole`
 - Background images have empty (0-byte) label files on purpose
 - Images were generated from text prompts and from the real road photos as
-  *style* references (different positions, angles and lighting — not copies)
+  *style* references (different positions, angles and lighting)
 
 `dataset/data.yaml`:
 
