@@ -1,0 +1,8 @@
+# Road-scene object detection dataset (synthetic, photorealistic)
+# No absolute `path` on purpose: train.py passes this file's absolute path,
+# so Ultralytics resolves images/ relative to this directory on any machine.
+train: images/train
+val: images/val
+
+nc: 2
+names: ['traffic_cone', 'pothole']

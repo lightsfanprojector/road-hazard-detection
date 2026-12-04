@@ -1,0 +1,30 @@
+# Environments / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Large model checkpoints (downloaded automatically)
+weights/
+*.pt
+*.pth
+
+# Training artifacts: keep only the run metadata
+runs/*
+!runs/road_yolo26n/
+runs/road_yolo26n/*
+!runs/road_yolo26n/results.csv
+!runs/road_yolo26n/args.yaml
+
+# Third-party reference photos and generated prediction outputs
+predictions/
+
+# Superseded / intermediate review images
+dataset_backup/
+preview/approval/
+preview/*_raw.png
+preview/preview_*
+preview/feedback_*
+
+# Ultralytics label caches (pickled, contain absolute paths)
+*.cache
